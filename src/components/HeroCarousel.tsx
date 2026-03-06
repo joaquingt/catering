@@ -39,8 +39,6 @@ export default function HeroCarousel() {
       aria-roledescription="carousel"
       aria-label="Featured catering events"
       className="relative flex min-h-screen items-center justify-center overflow-hidden bg-dark-deeper"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) setPaused(false);
